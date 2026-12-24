@@ -1,0 +1,9 @@
+{
+  "name": "Gurukrupa Auto Garage",
+  "short_name": "Gurukrupa Garage",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#2864df",
+  "icons": []
+}
